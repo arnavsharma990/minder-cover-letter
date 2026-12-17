@@ -383,9 +383,21 @@ section[id] {
   line-height: 1.68;
 }
 
-.section-intro__aside .ext-link {
+.section-intro__aside .ext-link,
+.section-intro__aside a {
   color: var(--forest);
   font-weight: 650;
+  text-decoration: underline;
+  text-decoration-color: rgba(23, 63, 49, 0.32);
+  text-underline-offset: 3px;
+  transition:
+    color 0.2s ease,
+    text-decoration-color 0.2s ease;
+}
+
+.section-intro__aside a:hover {
+  color: var(--forest-deep);
+  text-decoration-color: var(--forest);
 }
 
 /* --------------------------------------------------------------------------

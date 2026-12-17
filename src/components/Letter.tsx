@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Download, FileText } from 'lucide-react';
+import { Download, Eye, FileText } from 'lucide-react';
 import {
   letterSections,
   links,
@@ -53,12 +53,22 @@ export function Letter() {
             <>
               The complete text from the submitted PDF, with every reference
               linked. Prefer the original?{' '}
+              <a
+                href={PDF_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-link"
+              >
+                Visualize the PDF
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>{' '}
+              or{' '}
               <ExtLink
                 href={PDF_URL}
                 download="Arnav_Sharma_Minder_lfx.pdf"
                 className="inline-link"
               >
-                Download the PDF
+                download it
               </ExtLink>
               .
             </>
@@ -97,14 +107,28 @@ export function Letter() {
                     <span>2 pages · submitted application</span>
                   </div>
                 </div>
-                <a
-                  className="toc-card__link"
-                  href={PDF_URL}
-                  download="Arnav_Sharma_Minder_lfx.pdf"
-                >
-                  Download PDF
-                  <Download size={15} strokeWidth={1.9} aria-hidden="true" />
-                </a>
+                <div className="toc-card__links">
+                  <a
+                    className="toc-card__link toc-card__link--view"
+                    href={PDF_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Visualize the PDF
+                    <span className="toc-card__link-end">
+                      <Eye size={15} strokeWidth={1.9} aria-hidden="true" />
+                      <span className="sr-only"> (opens in a new tab)</span>
+                    </span>
+                  </a>
+                  <a
+                    className="toc-card__link"
+                    href={PDF_URL}
+                    download="Arnav_Sharma_Minder_lfx.pdf"
+                  >
+                    Download PDF
+                    <Download size={15} strokeWidth={1.9} aria-hidden="true" />
+                  </a>
+                </div>
               </div>
             </div>
           </aside>

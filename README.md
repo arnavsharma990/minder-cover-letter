@@ -4,7 +4,8 @@ A web edition of **Arnav Sharma's LFX Mentorship, Winter 2027 application for Mi
 It presents the submitted cover letter in full, then explains the twelve-week execution
 plan step by step with every contribution linked to its original thread.
 
-**Live site:** <https://arnavsharma990.github.io/minder-cover-letter/>
+- **Live site:** <https://arnavsharma990.github.io/minder-cover-letter/>
+- **Visualize the PDF:** <https://arnavsharma990.github.io/minder-cover-letter/Arnav_Sharma_Minder_lfx.pdf>
 
 ## What is on the page
 
